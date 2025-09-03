@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>testcss</title>
+  <style>
+    
+    .mainbody{
+      background: linear-gradient(135deg, #3a1c71, #d76d77, #ffaf7b);
+      width: 100%;
+      height: 84.52vh;
+      display: flex;
+      box-sizing: border-box;
+      padding-left: 18%;
+      padding-right: 18%;
+      padding-top: 4%;
+    }
+    .card{
+      border: 5px;
+      padding: 2px;
+      background-color: rgb(255, 255, 255);
+      height: 365px;
+      width: 180px;
+      margin: 10px;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+      transition: transform 0.3s ease,box-shadow 0.3s ease;
+    }
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 12px 20px rgba(0, 0, 0, 0.4);
+    }
+    .card-header{
+      display: block;
+    }
+    .messi{
+      border-radius: 20px 20px 80px 0px;
+      display: block;
+    }
+    .cardbody{
+      background-color: rgb(255, 255, 255);
+      margin-top: 2px;
+      height: 178px;
+      font-size: 16px;
+      width: 100%;
+      border-radius: 0 0 20px 20px;
+      box-sizing: border-box;
+      overflow: hidden;
+      text-align: center;
+      padding-top: 10px;
+      padding-left: 10px;
+      padding-right: 10px;
+    }
+    .barca{
+      margin-top: 11px;
+      width: 50px;
+      height: 50px;
+    }
+    .name{
+      height: 20px;
+      text-align: center;
+      margin:0px;
+      padding-bottom: 0px;
+    }
+    .mainfooter{
+      display: flex;
+    }
+  </style>
+  </head>
+<body style="margin: 0%;">
+  <div class="mainbody">
+
+    <div class="card">
+      <div class="card-header">
+      <img class="messi" src="./messi.png" width="180px" height="180px" alt="image not found">
+      </div>
+      <div class="name"><h3>Lionel Messi</h3></div>
+      <div class="cardbody">Whispers with the ball, weaving dreams through silent defender's fear.
+        <div class="logo"><img src="./barcalogo.png" alt="image not found" class="barca"></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+      <img class="messi" src="./iniesta.png" width="180px" height="180px" alt="image not found">
+      </div>
+      <div class="name"><h3>Andres Iniesta</h3></div>
+      <div class="cardbody">Painter of passes, soft-footed shadow shaping time and space.
+        <div class="logo"><img src="./barcalogo.png" alt="image not found" class="barca"></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+      <img class="messi" src="./ronaldinho.png" width="180px" height="180px" alt="image not found">
+      </div>
+      <div class="name"><h3>Ronaldinho</h3></div>
+      <div class="cardbody">Joy incarnate, samba soul casting spells with every smiling touch
+        <div class="logo"><img src="./barcalogo.png" alt="image not found" class="barca"></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+      <img class="messi" src="./cruyff.png" width="180px" height="180px" alt="image not found">
+      </div>
+      <div class="name"><h3>Johan Cruyff</h3></div>
+      <div class="cardbody">Mastermind of motion, elegance danced where tactics met genius.
+        <div class="logo"><img src="./barcalogo.png" alt="image not found" class="barca"></div>
+      </div>
+    </div>
+    
+  </div>
+  <div class="mainfooter" style="background-color: #2a0845; width: 100%; height: 100px; display: flex; justify-content: center; align-items: center; flex-direction: column; color: #ffaf7b; font-family: sans-serif;">
+  <div style="font-size: 24px; font-weight: bold;">FC Barcelona</div>
+  <div style="font-size: 16px; margin-top: 4px;">Més que un club</div>
+</div>
+</body>
+</html>
